@@ -1,6 +1,6 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-11-29 04:44 UTC_
+_마지막 실행: 2026-11-30 05:17 UTC_
 
 - `2026-11-27T05:56:13.957568+00:00` · designcompass-매거진 — [디익스팅션, 퇴비화 포장재에 형광빛 공룡을 그리다](https://designcompass.org/2026/11/27/de-extinction-dinosaur-packaging/)
 - `2026-11-27T05:56:13.957568+00:00` · designcompass-매거진 — [사파리 27.3 베타, 세로 탭과 웹사이트용 적응형 다크 모드 추가](https://designcompass.org/2026/11/27/safari-vertical-tabs-adaptive-dark-mode/)
@@ -33,4 +33,3 @@ _마지막 실행: 2026-11-29 04:44 UTC_
 - `2026-11-17T05:48:37.326784+00:00` · designcompass-매거진 — [로티 AI, 문장으로 만들고 직접 편집하는 애니메이션](https://designcompass.org/2026/11/16/lottie-ai-editable-vector-animation/)
 - `2026-11-17T05:48:37.326784+00:00` · designcompass-매거진 — [밀크샤, 바람에 흔들리는 풀을 담은 브랜드 아이덴티티](https://designcompass.org/2026/11/16/milksha-bito-brand-identity/)
 - `2026-11-17T05:48:37.326784+00:00` · designcompass-아티클 — [AI가 내 대신 전화를 걸기 시작했다](https://designcompass.org/2026/11/17/ai-agents-light-and-shadow/)
-- `2026-11-16T03:55:50.104037+00:00` · designcompass-매거진 — [피그마, 레이어 3D 편집 기능 공개](https://designcompass.org/2026/11/16/figma-3d-transforms/)
