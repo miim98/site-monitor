@@ -1,6 +1,6 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-11-30 05:17 UTC_
+_마지막 실행: 2026-12-01 13:13 UTC_
 
 - `2026-11-27T05:56:13.957568+00:00` · designcompass-매거진 — [디익스팅션, 퇴비화 포장재에 형광빛 공룡을 그리다](https://designcompass.org/2026/11/27/de-extinction-dinosaur-packaging/)
 - `2026-11-27T05:56:13.957568+00:00` · designcompass-매거진 — [사파리 27.3 베타, 세로 탭과 웹사이트용 적응형 다크 모드 추가](https://designcompass.org/2026/11/27/safari-vertical-tabs-adaptive-dark-mode/)
@@ -28,8 +28,3 @@ _마지막 실행: 2026-11-30 05:17 UTC_
 - `2026-11-18T05:13:52.907855+00:00` · designcompass-매거진 — [크리스털 스키, 로고의 ‘y’로 만든 눈송이 렌즈](https://designcompass.org/2026/11/18/crystal-ski-landor-rebrand/)
 - `2026-11-18T05:13:52.907855+00:00` · designcompass-매거진 — [인스타그램, DM 전용 앱 ‘다이렉트’ 테스트](https://designcompass.org/2026/11/18/instagram-direct-messaging-app/)
 - `2026-11-18T05:13:52.907855+00:00` · designcompass-매거진 — [아이폰 듀오, 얼굴 잠금 해제에 새 애니메이션](https://designcompass.org/2026/11/18/iphone-duo-face-unlock-animation/)
-- `2026-11-17T05:48:37.326784+00:00` · designcompass-매거진 — [싱가포르, 작은 붉은 점을 빛나는 구체로 확장하다](https://designcompass.org/2026/11/17/singapore-brand-identity-refresh/)
-- `2026-11-17T05:48:37.326784+00:00` · designcompass-매거진 — [구글 전화 앱, 수화기를 키우고 파란 그라데이션을 입히다](https://designcompass.org/2026/11/17/google-phone-gradient-icon-redesign/)
-- `2026-11-17T05:48:37.326784+00:00` · designcompass-매거진 — [로티 AI, 문장으로 만들고 직접 편집하는 애니메이션](https://designcompass.org/2026/11/16/lottie-ai-editable-vector-animation/)
-- `2026-11-17T05:48:37.326784+00:00` · designcompass-매거진 — [밀크샤, 바람에 흔들리는 풀을 담은 브랜드 아이덴티티](https://designcompass.org/2026/11/16/milksha-bito-brand-identity/)
-- `2026-11-17T05:48:37.326784+00:00` · designcompass-아티클 — [AI가 내 대신 전화를 걸기 시작했다](https://designcompass.org/2026/11/17/ai-agents-light-and-shadow/)
