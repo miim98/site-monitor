@@ -1,7 +1,14 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-01 13:13 UTC_
+_마지막 실행: 2026-12-02 19:21 UTC_
 
+- `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [애플 뮤직 리플레이, 연말 영상에 아티스트 이미지를 담고 전체 청취 기록 추가](https://designcompass.org/2026/12/02/apple-music-replay-all-time-highlights/)
+- `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [안드로이드 17, 테마 색조를 슬라이더로 조절](https://designcompass.org/2026/12/02/android-17-theme-color-slider/)
+- `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [비자, 로고의 첫 글자 ‘V’를 독립 심벌로 확장](https://designcompass.org/2026/12/01/visa-brand-identity-refresh-base-design/)
+- `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [유튜브 모바일, 반투명 캡슐 UI 비주얼 업데이트](https://designcompass.org/2026/12/01/youtube-mobile-glass-feed-tabs/)
+- `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [클로드, 대화에서 만든 도구를 맥·윈도우 앱으로 설치하는 기능 베타 공개](https://designcompass.org/2026/12/01/claude-artifacts-mac-windows-apps/)
+- `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [애플 뮤직, 가로 가사 화면으로 번지는 앨범 아트](https://designcompass.org/2026/11/30/apple-music-landscape-lyrics-animated-artwork/)
+- `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [구글 딥마인드, 제미나이 4 네온으로 핀볼이 조명을 켜는 오락실 구현](https://designcompass.org/2026/11/30/gemini-neon-arcade-pinball-simulation/)
 - `2026-11-27T05:56:13.957568+00:00` · designcompass-매거진 — [디익스팅션, 퇴비화 포장재에 형광빛 공룡을 그리다](https://designcompass.org/2026/11/27/de-extinction-dinosaur-packaging/)
 - `2026-11-27T05:56:13.957568+00:00` · designcompass-매거진 — [사파리 27.3 베타, 세로 탭과 웹사이트용 적응형 다크 모드 추가](https://designcompass.org/2026/11/27/safari-vertical-tabs-adaptive-dark-mode/)
 - `2026-11-27T05:56:13.957568+00:00` · designcompass-매거진 — [피그마, FigJam·Slides로 보드 정리와 발표 자료 제작 에이전트 확대](https://designcompass.org/2026/11/27/figma-agent-figjam-slides/)
@@ -25,6 +32,3 @@ _마지막 실행: 2026-12-01 13:13 UTC_
 - `2026-11-19T05:08:59.918045+00:00` · designcompass-매거진 — [애플, 2026 앱스토어 어워드 최종 후보 45개 공개](https://designcompass.org/2026/11/19/apple-app-store-awards-2026-finalists/)
 - `2026-11-19T05:08:59.918045+00:00` · designcompass-매거진 — [구글 지도, 여행 일정에 방문 순서를 표시하는 번호 핀 추가](https://designcompass.org/2026/11/19/google-maps-numbered-itinerary-pins/)
 - `2026-11-19T05:08:59.918045+00:00` · designcompass-매거진 — [퓨저, 문장으로 만드는 맞춤형 편집 도구 공개](https://designcompass.org/2026/11/18/fuser-tool-node/)
-- `2026-11-18T05:13:52.907855+00:00` · designcompass-매거진 — [크리스털 스키, 로고의 ‘y’로 만든 눈송이 렌즈](https://designcompass.org/2026/11/18/crystal-ski-landor-rebrand/)
-- `2026-11-18T05:13:52.907855+00:00` · designcompass-매거진 — [인스타그램, DM 전용 앱 ‘다이렉트’ 테스트](https://designcompass.org/2026/11/18/instagram-direct-messaging-app/)
-- `2026-11-18T05:13:52.907855+00:00` · designcompass-매거진 — [아이폰 듀오, 얼굴 잠금 해제에 새 애니메이션](https://designcompass.org/2026/11/18/iphone-duo-face-unlock-animation/)

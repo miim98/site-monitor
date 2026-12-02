@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-11-18T05:13:52.907855+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "크리스털 스키, 로고의 ‘y’로 만든 눈송이 렌즈",
-    "link": "https://designcompass.org/2026/11/18/crystal-ski-landor-rebrand/"
-  },
-  {
-    "timestamp": "2026-11-18T05:13:52.907855+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "인스타그램, DM 전용 앱 ‘다이렉트’ 테스트",
-    "link": "https://designcompass.org/2026/11/18/instagram-direct-messaging-app/"
-  },
-  {
-    "timestamp": "2026-11-18T05:13:52.907855+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "아이폰 듀오, 얼굴 잠금 해제에 새 애니메이션",
-    "link": "https://designcompass.org/2026/11/18/iphone-duo-face-unlock-animation/"
-  },
-  {
     "timestamp": "2026-11-19T05:08:59.918045+00:00",
     "site": "designcompass-매거진",
     "url": "https://designcompass.org/magazine/",
@@ -180,5 +159,54 @@
     "url": "https://designcompass.org/magazine/",
     "title": "피그마, FigJam·Slides로 보드 정리와 발표 자료 제작 에이전트 확대",
     "link": "https://designcompass.org/2026/11/27/figma-agent-figjam-slides/"
+  },
+  {
+    "timestamp": "2026-12-02T19:19:55.992843+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "애플 뮤직 리플레이, 연말 영상에 아티스트 이미지를 담고 전체 청취 기록 추가",
+    "link": "https://designcompass.org/2026/12/02/apple-music-replay-all-time-highlights/"
+  },
+  {
+    "timestamp": "2026-12-02T19:19:55.992843+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "안드로이드 17, 테마 색조를 슬라이더로 조절",
+    "link": "https://designcompass.org/2026/12/02/android-17-theme-color-slider/"
+  },
+  {
+    "timestamp": "2026-12-02T19:19:55.992843+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "비자, 로고의 첫 글자 ‘V’를 독립 심벌로 확장",
+    "link": "https://designcompass.org/2026/12/01/visa-brand-identity-refresh-base-design/"
+  },
+  {
+    "timestamp": "2026-12-02T19:19:55.992843+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "유튜브 모바일, 반투명 캡슐 UI 비주얼 업데이트",
+    "link": "https://designcompass.org/2026/12/01/youtube-mobile-glass-feed-tabs/"
+  },
+  {
+    "timestamp": "2026-12-02T19:19:55.992843+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "클로드, 대화에서 만든 도구를 맥·윈도우 앱으로 설치하는 기능 베타 공개",
+    "link": "https://designcompass.org/2026/12/01/claude-artifacts-mac-windows-apps/"
+  },
+  {
+    "timestamp": "2026-12-02T19:19:55.992843+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "애플 뮤직, 가로 가사 화면으로 번지는 앨범 아트",
+    "link": "https://designcompass.org/2026/11/30/apple-music-landscape-lyrics-animated-artwork/"
+  },
+  {
+    "timestamp": "2026-12-02T19:19:55.992843+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "구글 딥마인드, 제미나이 4 네온으로 핀볼이 조명을 켜는 오락실 구현",
+    "link": "https://designcompass.org/2026/11/30/gemini-neon-arcade-pinball-simulation/"
   }
 ]

@@ -14,6 +14,34 @@
     ]
   },
   {
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "items": [
+      {
+        "title": "애플 뮤직 리플레이, 연말 영상에 아티스트 이미지를 담고 전체 청취 기록 추가",
+        "link": "https://designcompass.org/2026/12/02/apple-music-replay-all-time-highlights/"
+      },
+      {
+        "title": "안드로이드 17, 테마 색조를 슬라이더로 조절",
+        "link": "https://designcompass.org/2026/12/02/android-17-theme-color-slider/"
+      }
+    ]
+  },
+  {
+    "site": "designcompass-아티클",
+    "url": "https://designcompass.org/article/",
+    "items": [
+      {
+        "title": "AI가 내 대신 전화를 걸기 시작했다",
+        "link": "https://designcompass.org/2026/11/17/ai-agents-light-and-shadow/"
+      },
+      {
+        "title": "케이스 스터디",
+        "link": "https://designcompass.org/category/article/case-study/"
+      }
+    ]
+  },
+  {
     "site": "does-web-mobile-platform",
     "url": "https://www.does.kr/projects/web-mobile-platform/",
     "items": [
