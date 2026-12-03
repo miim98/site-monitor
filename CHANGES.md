@@ -1,7 +1,11 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-02 19:21 UTC_
+_마지막 실행: 2026-12-03 22:58 UTC_
 
+- `2026-12-03T22:56:43.134584+00:00` · designcompass-매거진 — [팬톤, 2027년 올해의 색으로 물빛 청록색 ‘아쿠아 스플래시’ 선정](https://designcompass.org/2026/12/03/pantone-color-of-the-year-aqua-splash/)
+- `2026-12-03T22:56:43.134584+00:00` · designcompass-매거진 — [스포티파이 랩드, 음악에 맞춰 등고선 그래픽이 움직이는 연말 결산 공개](https://designcompass.org/2026/12/03/spotify-wrapped-audio-reactive-design/)
+- `2026-12-03T22:56:43.134584+00:00` · designcompass-매거진 — [챗GPT, 개인 비서 ‘닷’ 플러스로 확대](https://designcompass.org/2026/12/03/chatgpt-dots-plus/)
+- `2026-12-03T22:56:43.134584+00:00` · designcompass-매거진 — [유튜브 리캡, 최대 6년의 시청 기록을 스크랩북으로 정리](https://designcompass.org/2026/12/03/youtube-recap-scrapbook-scratch-cards/)
 - `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [애플 뮤직 리플레이, 연말 영상에 아티스트 이미지를 담고 전체 청취 기록 추가](https://designcompass.org/2026/12/02/apple-music-replay-all-time-highlights/)
 - `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [안드로이드 17, 테마 색조를 슬라이더로 조절](https://designcompass.org/2026/12/02/android-17-theme-color-slider/)
 - `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [비자, 로고의 첫 글자 ‘V’를 독립 심벌로 확장](https://designcompass.org/2026/12/01/visa-brand-identity-refresh-base-design/)
@@ -28,7 +32,3 @@ _마지막 실행: 2026-12-02 19:21 UTC_
 - `2026-11-23T04:51:40.329085+00:00` · designcompass-매거진 — [클로드 모바일, 채팅·프로젝트·코드·아티팩트를 탭으로](https://designcompass.org/2026/11/23/claude-mobile-app-tab-bar-redesign/)
 - `2026-11-20T04:57:40.549741+00:00` · designcompass-매거진 — [피그마 AI, 여러 모델이 만든 이미지를 한 화면에서 비교](https://designcompass.org/2026/11/20/figma-ai-image-model-comparison/)
 - `2026-11-20T04:57:40.549741+00:00` · designcompass-매거진 — [메이커스 마크, 병목의 붉은 왁스를 브랜드 그래픽으로 확장](https://designcompass.org/2026/11/20/makers-mark-red-wax-brand-identity/)
-- `2026-11-19T05:08:59.918045+00:00` · designcompass-매거진 — [에이바 스튜디오, 인기 출시 영상의 컷을 내 제품 화면으로](https://designcompass.org/2026/11/19/ava-studio-launch-videos/)
-- `2026-11-19T05:08:59.918045+00:00` · designcompass-매거진 — [애플, 2026 앱스토어 어워드 최종 후보 45개 공개](https://designcompass.org/2026/11/19/apple-app-store-awards-2026-finalists/)
-- `2026-11-19T05:08:59.918045+00:00` · designcompass-매거진 — [구글 지도, 여행 일정에 방문 순서를 표시하는 번호 핀 추가](https://designcompass.org/2026/11/19/google-maps-numbered-itinerary-pins/)
-- `2026-11-19T05:08:59.918045+00:00` · designcompass-매거진 — [퓨저, 문장으로 만드는 맞춤형 편집 도구 공개](https://designcompass.org/2026/11/18/fuser-tool-node/)
