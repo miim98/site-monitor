@@ -1,19 +1,5 @@
 [
   {
-    "timestamp": "2026-11-20T04:57:40.549741+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "피그마 AI, 여러 모델이 만든 이미지를 한 화면에서 비교",
-    "link": "https://designcompass.org/2026/11/20/figma-ai-image-model-comparison/"
-  },
-  {
-    "timestamp": "2026-11-20T04:57:40.549741+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "메이커스 마크, 병목의 붉은 왁스를 브랜드 그래픽으로 확장",
-    "link": "https://designcompass.org/2026/11/20/makers-mark-red-wax-brand-identity/"
-  },
-  {
     "timestamp": "2026-11-23T04:51:40.329085+00:00",
     "site": "designcompass-매거진",
     "url": "https://designcompass.org/magazine/",
@@ -208,5 +194,33 @@
     "url": "https://designcompass.org/magazine/",
     "title": "유튜브 리캡, 최대 6년의 시청 기록을 스크랩북으로 정리",
     "link": "https://designcompass.org/2026/12/03/youtube-recap-scrapbook-scratch-cards/"
+  },
+  {
+    "timestamp": "2026-12-04T12:09:18.813976+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "GOB, 서체로 설계한 귀마개 브랜딩",
+    "link": "https://designcompass.org/2026/12/04/gob-earplugs-brand-identity-packaging/"
+  },
+  {
+    "timestamp": "2026-12-04T12:09:18.813976+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "구글, AI를 위한 컬러 시스템 디자인",
+    "link": "https://designcompass.org/2026/12/04/google-workspace-icon-gradient-design/"
+  },
+  {
+    "timestamp": "2026-12-04T12:09:18.813976+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "애플, 2026 앱스토어 어워드 수상작 발표",
+    "link": "https://designcompass.org/2026/12/04/apple-app-store-awards-2026-winners/"
+  },
+  {
+    "timestamp": "2026-12-04T12:09:18.813976+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "스이카, 펭귄 잇는 보라색 토끼 마스코트 공개",
+    "link": "https://designcompass.org/2026/11/29/suica-purple-rabbit-mascot/"
   }
 ]

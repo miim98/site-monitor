@@ -1,7 +1,11 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-03 22:58 UTC_
+_마지막 실행: 2026-12-04 12:10 UTC_
 
+- `2026-12-04T12:09:18.813976+00:00` · designcompass-매거진 — [GOB, 서체로 설계한 귀마개 브랜딩](https://designcompass.org/2026/12/04/gob-earplugs-brand-identity-packaging/)
+- `2026-12-04T12:09:18.813976+00:00` · designcompass-매거진 — [구글, AI를 위한 컬러 시스템 디자인](https://designcompass.org/2026/12/04/google-workspace-icon-gradient-design/)
+- `2026-12-04T12:09:18.813976+00:00` · designcompass-매거진 — [애플, 2026 앱스토어 어워드 수상작 발표](https://designcompass.org/2026/12/04/apple-app-store-awards-2026-winners/)
+- `2026-12-04T12:09:18.813976+00:00` · designcompass-매거진 — [스이카, 펭귄 잇는 보라색 토끼 마스코트 공개](https://designcompass.org/2026/11/29/suica-purple-rabbit-mascot/)
 - `2026-12-03T22:56:43.134584+00:00` · designcompass-매거진 — [팬톤, 2027년 올해의 색으로 물빛 청록색 ‘아쿠아 스플래시’ 선정](https://designcompass.org/2026/12/03/pantone-color-of-the-year-aqua-splash/)
 - `2026-12-03T22:56:43.134584+00:00` · designcompass-매거진 — [스포티파이 랩드, 음악에 맞춰 등고선 그래픽이 움직이는 연말 결산 공개](https://designcompass.org/2026/12/03/spotify-wrapped-audio-reactive-design/)
 - `2026-12-03T22:56:43.134584+00:00` · designcompass-매거진 — [챗GPT, 개인 비서 ‘닷’ 플러스로 확대](https://designcompass.org/2026/12/03/chatgpt-dots-plus/)
@@ -30,5 +34,3 @@ _마지막 실행: 2026-12-03 22:58 UTC_
 - `2026-11-24T07:41:14.695091+00:00` · designcompass-매거진 — [테슬라, GTA처럼 도로 위에 회전 방향을 띄운 주행 화면](https://designcompass.org/2026/11/24/tesla-fsd-v15-reality-view/)
 - `2026-11-23T04:51:40.329085+00:00` · designcompass-매거진 — [도커, 컨테이너를 내려놓은 고래 로고 공개](https://designcompass.org/2026/11/23/docker-moby-whale-logo-redesign/)
 - `2026-11-23T04:51:40.329085+00:00` · designcompass-매거진 — [클로드 모바일, 채팅·프로젝트·코드·아티팩트를 탭으로](https://designcompass.org/2026/11/23/claude-mobile-app-tab-bar-redesign/)
-- `2026-11-20T04:57:40.549741+00:00` · designcompass-매거진 — [피그마 AI, 여러 모델이 만든 이미지를 한 화면에서 비교](https://designcompass.org/2026/11/20/figma-ai-image-model-comparison/)
-- `2026-11-20T04:57:40.549741+00:00` · designcompass-매거진 — [메이커스 마크, 병목의 붉은 왁스를 브랜드 그래픽으로 확장](https://designcompass.org/2026/11/20/makers-mark-red-wax-brand-identity/)
