@@ -1,6 +1,6 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-05 05:21 UTC_
+_마지막 실행: 2026-12-06 04:58 UTC_
 
 - `2026-12-04T12:09:18.813976+00:00` · designcompass-매거진 — [GOB, 서체로 설계한 귀마개 브랜딩](https://designcompass.org/2026/12/04/gob-earplugs-brand-identity-packaging/)
 - `2026-12-04T12:09:18.813976+00:00` · designcompass-매거진 — [구글, AI를 위한 컬러 시스템 디자인](https://designcompass.org/2026/12/04/google-workspace-icon-gradient-design/)
