@@ -1,7 +1,12 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-07 05:21 UTC_
+_마지막 실행: 2026-12-08 09:07 UTC_
 
+- `2026-12-08T09:06:13.730269+00:00` · designcompass-매거진 — [카란 싱, 강렬한 밤의 역광으로 그리는 사물의 윤곽](https://designcompass.org/2026/12/08/karan-singh-graphic-design-color-pattern/)
+- `2026-12-08T09:06:13.730269+00:00` · designcompass-매거진 — [애플 건강, 장기 추이와 ‘건강 나이’를 보여주는 화면을 iOS 27.3 출시 후보판에 추가](https://designcompass.org/2026/12/08/apple-health-age-longevity-ios/)
+- `2026-12-08T09:06:13.730269+00:00` · designcompass-매거진 — [챗GPT, 대화 옆에서 팀원과 같은 피그마 캔버스 편집](https://designcompass.org/2026/12/08/figma-live-canvas-chatgpt/)
+- `2026-12-08T09:06:13.730269+00:00` · designcompass-매거진 — [엑스, 웹 일부 화면에서 처프 대신 가변 서체 XVF 포착](https://designcompass.org/2026/12/07/x-web-font-chirp-xvf/)
+- `2026-12-08T09:06:13.730269+00:00` · designcompass-매거진 — [스포티파이, 2026 랩드의 추상 도형을 모아 지구본을 만든 과정 공개](https://designcompass.org/2026/12/07/spotify-wrapped-globe-design-process/)
 - `2026-12-04T12:09:18.813976+00:00` · designcompass-매거진 — [GOB, 서체로 설계한 귀마개 브랜딩](https://designcompass.org/2026/12/04/gob-earplugs-brand-identity-packaging/)
 - `2026-12-04T12:09:18.813976+00:00` · designcompass-매거진 — [구글, AI를 위한 컬러 시스템 디자인](https://designcompass.org/2026/12/04/google-workspace-icon-gradient-design/)
 - `2026-12-04T12:09:18.813976+00:00` · designcompass-매거진 — [애플, 2026 앱스토어 어워드 수상작 발표](https://designcompass.org/2026/12/04/apple-app-store-awards-2026-winners/)
@@ -28,7 +33,3 @@ _마지막 실행: 2026-12-07 05:21 UTC_
 - `2026-11-25T06:10:59.957146+00:00` · designcompass-매거진 — [고기야, 달리는 빨간 마스코트를 내세운 한국식 바비큐 브랜딩](https://designcompass.org/2026/11/25/gogiya-korean-bbq-mascot-branding/)
 - `2026-11-25T06:10:59.957146+00:00` · designcompass-매거진 — [구글 번역, 11년 만에 종이 접힌 자국을 지운 새 아이콘](https://designcompass.org/2026/11/25/google-translate-gradient-icon-redesign/)
 - `2026-11-25T06:10:59.957146+00:00` · designcompass-매거진 — [클로드 쉽, 코드 검토부터 팀 규칙에 따른 승인까지](https://designcompass.org/2026/11/25/claude-ship-code-review-approval/)
-- `2026-11-24T07:41:14.695091+00:00` · designcompass-매거진 — [누뱅크, 로고의 두 글자로 전용 서체를 만들다](https://designcompass.org/2026/11/24/nubank-rebrand-nu-sans/)
-- `2026-11-24T07:41:14.695091+00:00` · designcompass-매거진 — [네이버 멤버십, 로고에서 플러스를 빼고 초록색으로 통일](https://designcompass.org/2026/11/24/naver-membership-logo-redesign/)
-- `2026-11-24T07:41:14.695091+00:00` · designcompass-매거진 — [구글 검색, 홈 화면의 검색 버튼 자리에 AI 도구를 놓다](https://designcompass.org/2026/11/24/google-search-homepage-ai-redesign/)
-- `2026-11-24T07:41:14.695091+00:00` · designcompass-매거진 — [테슬라, GTA처럼 도로 위에 회전 방향을 띄운 주행 화면](https://designcompass.org/2026/11/24/tesla-fsd-v15-reality-view/)

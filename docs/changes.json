@@ -1,33 +1,5 @@
 [
   {
-    "timestamp": "2026-11-24T07:41:14.695091+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "누뱅크, 로고의 두 글자로 전용 서체를 만들다",
-    "link": "https://designcompass.org/2026/11/24/nubank-rebrand-nu-sans/"
-  },
-  {
-    "timestamp": "2026-11-24T07:41:14.695091+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "네이버 멤버십, 로고에서 플러스를 빼고 초록색으로 통일",
-    "link": "https://designcompass.org/2026/11/24/naver-membership-logo-redesign/"
-  },
-  {
-    "timestamp": "2026-11-24T07:41:14.695091+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "구글 검색, 홈 화면의 검색 버튼 자리에 AI 도구를 놓다",
-    "link": "https://designcompass.org/2026/11/24/google-search-homepage-ai-redesign/"
-  },
-  {
-    "timestamp": "2026-11-24T07:41:14.695091+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "테슬라, GTA처럼 도로 위에 회전 방향을 띄운 주행 화면",
-    "link": "https://designcompass.org/2026/11/24/tesla-fsd-v15-reality-view/"
-  },
-  {
     "timestamp": "2026-11-25T06:10:59.957146+00:00",
     "site": "designcompass-매거진",
     "url": "https://designcompass.org/magazine/",
@@ -208,5 +180,40 @@
     "url": "https://designcompass.org/magazine/",
     "title": "스이카, 펭귄 잇는 보라색 토끼 마스코트 공개",
     "link": "https://designcompass.org/2026/11/29/suica-purple-rabbit-mascot/"
+  },
+  {
+    "timestamp": "2026-12-08T09:06:13.730269+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "카란 싱, 강렬한 밤의 역광으로 그리는 사물의 윤곽",
+    "link": "https://designcompass.org/2026/12/08/karan-singh-graphic-design-color-pattern/"
+  },
+  {
+    "timestamp": "2026-12-08T09:06:13.730269+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "애플 건강, 장기 추이와 ‘건강 나이’를 보여주는 화면을 iOS 27.3 출시 후보판에 추가",
+    "link": "https://designcompass.org/2026/12/08/apple-health-age-longevity-ios/"
+  },
+  {
+    "timestamp": "2026-12-08T09:06:13.730269+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "챗GPT, 대화 옆에서 팀원과 같은 피그마 캔버스 편집",
+    "link": "https://designcompass.org/2026/12/08/figma-live-canvas-chatgpt/"
+  },
+  {
+    "timestamp": "2026-12-08T09:06:13.730269+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "엑스, 웹 일부 화면에서 처프 대신 가변 서체 XVF 포착",
+    "link": "https://designcompass.org/2026/12/07/x-web-font-chirp-xvf/"
+  },
+  {
+    "timestamp": "2026-12-08T09:06:13.730269+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "스포티파이, 2026 랩드의 추상 도형을 모아 지구본을 만든 과정 공개",
+    "link": "https://designcompass.org/2026/12/07/spotify-wrapped-globe-design-process/"
   }
 ]
