@@ -1,7 +1,11 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-08 09:07 UTC_
+_마지막 실행: 2026-12-09 08:42 UTC_
 
+- `2026-12-09T08:41:18.976415+00:00` · plusx-experience — [eyes](https://www.plus-ex.com/experience#eyes)
+- `2026-12-09T08:41:18.976415+00:00` · designcompass-매거진 — [에어프랑스-KLM, 두 항공사 이름을 뺀 ‘아라벨’에 엇갈린 반응](https://designcompass.org/2026/12/09/air-france-klm-aravel-group-rebrand/)
+- `2026-12-09T08:41:18.976415+00:00` · designcompass-매거진 — [커피빈코리아, 광화문을 로고에 담은 ‘커피서울’로 간판 교체](https://designcompass.org/2026/12/09/coffee-bean-korea-coffee-seoul-rebrand/)
+- `2026-12-09T08:41:18.976415+00:00` · designcompass-매거진 — [구글, 나노 바나나 3에서 이미지 속 사물만 골라 편집](https://designcompass.org/2026/12/09/google-nano-banana-3-object-editing/)
 - `2026-12-08T09:06:13.730269+00:00` · designcompass-매거진 — [카란 싱, 강렬한 밤의 역광으로 그리는 사물의 윤곽](https://designcompass.org/2026/12/08/karan-singh-graphic-design-color-pattern/)
 - `2026-12-08T09:06:13.730269+00:00` · designcompass-매거진 — [애플 건강, 장기 추이와 ‘건강 나이’를 보여주는 화면을 iOS 27.3 출시 후보판에 추가](https://designcompass.org/2026/12/08/apple-health-age-longevity-ios/)
 - `2026-12-08T09:06:13.730269+00:00` · designcompass-매거진 — [챗GPT, 대화 옆에서 팀원과 같은 피그마 캔버스 편집](https://designcompass.org/2026/12/08/figma-live-canvas-chatgpt/)
@@ -28,8 +32,3 @@ _마지막 실행: 2026-12-08 09:07 UTC_
 - `2026-11-26T06:02:23.485104+00:00` · designcompass-매거진 — [파토스, 노래하는 백조에 펑크를 입히다](https://designcompass.org/2026/11/26/pathos-punk-swan-brand-identity/)
 - `2026-11-26T06:02:23.485104+00:00` · designcompass-매거진 — [유튜브, 홈 영상 아래 좋아요·댓글·저장 버튼 테스트](https://designcompass.org/2026/11/26/youtube-home-feed-like-comment-save-buttons-test/)
 - `2026-11-26T06:02:23.485104+00:00` · designcompass-매거진 — [삼성 One UI 9.5, 카메라 주변으로 옮긴 실시간 알림 테스트](https://designcompass.org/2026/11/26/samsung-one-ui-9-5-now-bar-live-notifications-redesign/)
-- `2026-11-25T06:10:59.957146+00:00` · designcompass-매거진 — [컴퍼스 디자인 시스템 디지털 회원 카드](https://designcompass.org/2026/11/25/compass-design-system-membership-card/)
-- `2026-11-25T06:10:59.957146+00:00` · designcompass-매거진 — [포에트리 재단, 시구 사이를 달리는 페가수스 로고](https://designcompass.org/2026/11/25/poetry-foundation-pegasus-motion-identity/)
-- `2026-11-25T06:10:59.957146+00:00` · designcompass-매거진 — [고기야, 달리는 빨간 마스코트를 내세운 한국식 바비큐 브랜딩](https://designcompass.org/2026/11/25/gogiya-korean-bbq-mascot-branding/)
-- `2026-11-25T06:10:59.957146+00:00` · designcompass-매거진 — [구글 번역, 11년 만에 종이 접힌 자국을 지운 새 아이콘](https://designcompass.org/2026/11/25/google-translate-gradient-icon-redesign/)
-- `2026-11-25T06:10:59.957146+00:00` · designcompass-매거진 — [클로드 쉽, 코드 검토부터 팀 규칙에 따른 승인까지](https://designcompass.org/2026/11/25/claude-ship-code-review-approval/)

@@ -1,40 +1,5 @@
 [
   {
-    "timestamp": "2026-11-25T06:10:59.957146+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "컴퍼스 디자인 시스템 디지털 회원 카드",
-    "link": "https://designcompass.org/2026/11/25/compass-design-system-membership-card/"
-  },
-  {
-    "timestamp": "2026-11-25T06:10:59.957146+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "포에트리 재단, 시구 사이를 달리는 페가수스 로고",
-    "link": "https://designcompass.org/2026/11/25/poetry-foundation-pegasus-motion-identity/"
-  },
-  {
-    "timestamp": "2026-11-25T06:10:59.957146+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "고기야, 달리는 빨간 마스코트를 내세운 한국식 바비큐 브랜딩",
-    "link": "https://designcompass.org/2026/11/25/gogiya-korean-bbq-mascot-branding/"
-  },
-  {
-    "timestamp": "2026-11-25T06:10:59.957146+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "구글 번역, 11년 만에 종이 접힌 자국을 지운 새 아이콘",
-    "link": "https://designcompass.org/2026/11/25/google-translate-gradient-icon-redesign/"
-  },
-  {
-    "timestamp": "2026-11-25T06:10:59.957146+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "클로드 쉽, 코드 검토부터 팀 규칙에 따른 승인까지",
-    "link": "https://designcompass.org/2026/11/25/claude-ship-code-review-approval/"
-  },
-  {
     "timestamp": "2026-11-26T06:02:23.485104+00:00",
     "site": "designcompass-매거진",
     "url": "https://designcompass.org/magazine/",
@@ -215,5 +180,33 @@
     "url": "https://designcompass.org/magazine/",
     "title": "스포티파이, 2026 랩드의 추상 도형을 모아 지구본을 만든 과정 공개",
     "link": "https://designcompass.org/2026/12/07/spotify-wrapped-globe-design-process/"
+  },
+  {
+    "timestamp": "2026-12-09T08:41:18.976415+00:00",
+    "site": "plusx-experience",
+    "url": "https://www.plus-ex.com/experience",
+    "title": "eyes",
+    "link": "https://www.plus-ex.com/experience#eyes"
+  },
+  {
+    "timestamp": "2026-12-09T08:41:18.976415+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "에어프랑스-KLM, 두 항공사 이름을 뺀 ‘아라벨’에 엇갈린 반응",
+    "link": "https://designcompass.org/2026/12/09/air-france-klm-aravel-group-rebrand/"
+  },
+  {
+    "timestamp": "2026-12-09T08:41:18.976415+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "커피빈코리아, 광화문을 로고에 담은 ‘커피서울’로 간판 교체",
+    "link": "https://designcompass.org/2026/12/09/coffee-bean-korea-coffee-seoul-rebrand/"
+  },
+  {
+    "timestamp": "2026-12-09T08:41:18.976415+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "구글, 나노 바나나 3에서 이미지 속 사물만 골라 편집",
+    "link": "https://designcompass.org/2026/12/09/google-nano-banana-3-object-editing/"
   }
 ]
