@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-11-26T06:02:23.485104+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "파토스, 노래하는 백조에 펑크를 입히다",
-    "link": "https://designcompass.org/2026/11/26/pathos-punk-swan-brand-identity/"
-  },
-  {
-    "timestamp": "2026-11-26T06:02:23.485104+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "유튜브, 홈 영상 아래 좋아요·댓글·저장 버튼 테스트",
-    "link": "https://designcompass.org/2026/11/26/youtube-home-feed-like-comment-save-buttons-test/"
-  },
-  {
-    "timestamp": "2026-11-26T06:02:23.485104+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "삼성 One UI 9.5, 카메라 주변으로 옮긴 실시간 알림 테스트",
-    "link": "https://designcompass.org/2026/11/26/samsung-one-ui-9-5-now-bar-live-notifications-redesign/"
-  },
-  {
     "timestamp": "2026-11-27T05:56:13.957568+00:00",
     "site": "designcompass-매거진",
     "url": "https://designcompass.org/magazine/",
@@ -208,5 +187,19 @@
     "url": "https://designcompass.org/magazine/",
     "title": "구글, 나노 바나나 3에서 이미지 속 사물만 골라 편집",
     "link": "https://designcompass.org/2026/12/09/google-nano-banana-3-object-editing/"
+  },
+  {
+    "timestamp": "2026-12-10T12:10:02.811252+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "미드저니 V9, 프롬프트를 쓰는 동안 이미지가 바뀝니다",
+    "link": "https://designcompass.org/2026/12/10/midjourney-v9-live-image-previews/"
+  },
+  {
+    "timestamp": "2026-12-10T12:10:02.811252+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "아이즈, 렌즈의 굴절과 초점을 앱에 담은 리브랜딩",
+    "link": "https://designcompass.org/2026/12/10/plus-x-eyes-rebrand/"
   }
 ]

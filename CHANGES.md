@@ -1,7 +1,9 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-09 08:42 UTC_
+_마지막 실행: 2026-12-10 12:11 UTC_
 
+- `2026-12-10T12:10:02.811252+00:00` · designcompass-매거진 — [미드저니 V9, 프롬프트를 쓰는 동안 이미지가 바뀝니다](https://designcompass.org/2026/12/10/midjourney-v9-live-image-previews/)
+- `2026-12-10T12:10:02.811252+00:00` · designcompass-매거진 — [아이즈, 렌즈의 굴절과 초점을 앱에 담은 리브랜딩](https://designcompass.org/2026/12/10/plus-x-eyes-rebrand/)
 - `2026-12-09T08:41:18.976415+00:00` · plusx-experience — [eyes](https://www.plus-ex.com/experience#eyes)
 - `2026-12-09T08:41:18.976415+00:00` · designcompass-매거진 — [에어프랑스-KLM, 두 항공사 이름을 뺀 ‘아라벨’에 엇갈린 반응](https://designcompass.org/2026/12/09/air-france-klm-aravel-group-rebrand/)
 - `2026-12-09T08:41:18.976415+00:00` · designcompass-매거진 — [커피빈코리아, 광화문을 로고에 담은 ‘커피서울’로 간판 교체](https://designcompass.org/2026/12/09/coffee-bean-korea-coffee-seoul-rebrand/)
@@ -29,6 +31,3 @@ _마지막 실행: 2026-12-09 08:42 UTC_
 - `2026-11-27T05:56:13.957568+00:00` · designcompass-매거진 — [디익스팅션, 퇴비화 포장재에 형광빛 공룡을 그리다](https://designcompass.org/2026/11/27/de-extinction-dinosaur-packaging/)
 - `2026-11-27T05:56:13.957568+00:00` · designcompass-매거진 — [사파리 27.3 베타, 세로 탭과 웹사이트용 적응형 다크 모드 추가](https://designcompass.org/2026/11/27/safari-vertical-tabs-adaptive-dark-mode/)
 - `2026-11-27T05:56:13.957568+00:00` · designcompass-매거진 — [피그마, FigJam·Slides로 보드 정리와 발표 자료 제작 에이전트 확대](https://designcompass.org/2026/11/27/figma-agent-figjam-slides/)
-- `2026-11-26T06:02:23.485104+00:00` · designcompass-매거진 — [파토스, 노래하는 백조에 펑크를 입히다](https://designcompass.org/2026/11/26/pathos-punk-swan-brand-identity/)
-- `2026-11-26T06:02:23.485104+00:00` · designcompass-매거진 — [유튜브, 홈 영상 아래 좋아요·댓글·저장 버튼 테스트](https://designcompass.org/2026/11/26/youtube-home-feed-like-comment-save-buttons-test/)
-- `2026-11-26T06:02:23.485104+00:00` · designcompass-매거진 — [삼성 One UI 9.5, 카메라 주변으로 옮긴 실시간 알림 테스트](https://designcompass.org/2026/11/26/samsung-one-ui-9-5-now-bar-live-notifications-redesign/)
