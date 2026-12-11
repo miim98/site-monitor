@@ -18,26 +18,12 @@
     "url": "https://designcompass.org/magazine/",
     "items": [
       {
-        "title": "미드저니 V9, 프롬프트를 쓰는 동안 이미지가 바뀝니다",
-        "link": "https://designcompass.org/2026/12/10/midjourney-v9-live-image-previews/"
+        "title": "메타 뮤즈, 인스타그램에 저장한 장소로 일정을 짜는 AI 에이전트 한국 출시",
+        "link": "https://designcompass.org/2026/12/11/meta-muse-korea-launch/"
       },
       {
-        "title": "아이즈, 렌즈의 굴절과 초점을 앱에 담은 리브랜딩",
-        "link": "https://designcompass.org/2026/12/10/plus-x-eyes-rebrand/"
-      }
-    ]
-  },
-  {
-    "site": "designcompass-아티클",
-    "url": "https://designcompass.org/article/",
-    "items": [
-      {
-        "title": "AI가 내 대신 전화를 걸기 시작했다",
-        "link": "https://designcompass.org/2026/11/17/ai-agents-light-and-shadow/"
-      },
-      {
-        "title": "케이스 스터디",
-        "link": "https://designcompass.org/category/article/case-study/"
+        "title": "아마존웹서비스, 작은 블록으로 만든 새 브랜드 아이덴티티 공개",
+        "link": "https://designcompass.org/2026/12/11/aws-rebrand-koto-building-blocks/"
       }
     ]
   },

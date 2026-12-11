@@ -1,7 +1,9 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-10 12:11 UTC_
+_마지막 실행: 2026-12-11 12:56 UTC_
 
+- `2026-12-11T12:54:34.987572+00:00` · designcompass-매거진 — [메타 뮤즈, 인스타그램에 저장한 장소로 일정을 짜는 AI 에이전트 한국 출시](https://designcompass.org/2026/12/11/meta-muse-korea-launch/)
+- `2026-12-11T12:54:34.987572+00:00` · designcompass-매거진 — [아마존웹서비스, 작은 블록으로 만든 새 브랜드 아이덴티티 공개](https://designcompass.org/2026/12/11/aws-rebrand-koto-building-blocks/)
 - `2026-12-10T12:10:02.811252+00:00` · designcompass-매거진 — [미드저니 V9, 프롬프트를 쓰는 동안 이미지가 바뀝니다](https://designcompass.org/2026/12/10/midjourney-v9-live-image-previews/)
 - `2026-12-10T12:10:02.811252+00:00` · designcompass-매거진 — [아이즈, 렌즈의 굴절과 초점을 앱에 담은 리브랜딩](https://designcompass.org/2026/12/10/plus-x-eyes-rebrand/)
 - `2026-12-09T08:41:18.976415+00:00` · plusx-experience — [eyes](https://www.plus-ex.com/experience#eyes)
@@ -28,6 +30,3 @@ _마지막 실행: 2026-12-10 12:11 UTC_
 - `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [클로드, 대화에서 만든 도구를 맥·윈도우 앱으로 설치하는 기능 베타 공개](https://designcompass.org/2026/12/01/claude-artifacts-mac-windows-apps/)
 - `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [애플 뮤직, 가로 가사 화면으로 번지는 앨범 아트](https://designcompass.org/2026/11/30/apple-music-landscape-lyrics-animated-artwork/)
 - `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [구글 딥마인드, 제미나이 4 네온으로 핀볼이 조명을 켜는 오락실 구현](https://designcompass.org/2026/11/30/gemini-neon-arcade-pinball-simulation/)
-- `2026-11-27T05:56:13.957568+00:00` · designcompass-매거진 — [디익스팅션, 퇴비화 포장재에 형광빛 공룡을 그리다](https://designcompass.org/2026/11/27/de-extinction-dinosaur-packaging/)
-- `2026-11-27T05:56:13.957568+00:00` · designcompass-매거진 — [사파리 27.3 베타, 세로 탭과 웹사이트용 적응형 다크 모드 추가](https://designcompass.org/2026/11/27/safari-vertical-tabs-adaptive-dark-mode/)
-- `2026-11-27T05:56:13.957568+00:00` · designcompass-매거진 — [피그마, FigJam·Slides로 보드 정리와 발표 자료 제작 에이전트 확대](https://designcompass.org/2026/11/27/figma-agent-figjam-slides/)

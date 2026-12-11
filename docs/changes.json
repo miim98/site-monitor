@@ -1,26 +1,5 @@
 [
   {
-    "timestamp": "2026-11-27T05:56:13.957568+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "디익스팅션, 퇴비화 포장재에 형광빛 공룡을 그리다",
-    "link": "https://designcompass.org/2026/11/27/de-extinction-dinosaur-packaging/"
-  },
-  {
-    "timestamp": "2026-11-27T05:56:13.957568+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "사파리 27.3 베타, 세로 탭과 웹사이트용 적응형 다크 모드 추가",
-    "link": "https://designcompass.org/2026/11/27/safari-vertical-tabs-adaptive-dark-mode/"
-  },
-  {
-    "timestamp": "2026-11-27T05:56:13.957568+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "피그마, FigJam·Slides로 보드 정리와 발표 자료 제작 에이전트 확대",
-    "link": "https://designcompass.org/2026/11/27/figma-agent-figjam-slides/"
-  },
-  {
     "timestamp": "2026-12-02T19:19:55.992843+00:00",
     "site": "designcompass-매거진",
     "url": "https://designcompass.org/magazine/",
@@ -201,5 +180,19 @@
     "url": "https://designcompass.org/magazine/",
     "title": "아이즈, 렌즈의 굴절과 초점을 앱에 담은 리브랜딩",
     "link": "https://designcompass.org/2026/12/10/plus-x-eyes-rebrand/"
+  },
+  {
+    "timestamp": "2026-12-11T12:54:34.987572+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "메타 뮤즈, 인스타그램에 저장한 장소로 일정을 짜는 AI 에이전트 한국 출시",
+    "link": "https://designcompass.org/2026/12/11/meta-muse-korea-launch/"
+  },
+  {
+    "timestamp": "2026-12-11T12:54:34.987572+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "아마존웹서비스, 작은 블록으로 만든 새 브랜드 아이덴티티 공개",
+    "link": "https://designcompass.org/2026/12/11/aws-rebrand-koto-building-blocks/"
   }
 ]
