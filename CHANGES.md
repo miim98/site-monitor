@@ -1,6 +1,6 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-11 12:56 UTC_
+_마지막 실행: 2026-12-12 13:03 UTC_
 
 - `2026-12-11T12:54:34.987572+00:00` · designcompass-매거진 — [메타 뮤즈, 인스타그램에 저장한 장소로 일정을 짜는 AI 에이전트 한국 출시](https://designcompass.org/2026/12/11/meta-muse-korea-launch/)
 - `2026-12-11T12:54:34.987572+00:00` · designcompass-매거진 — [아마존웹서비스, 작은 블록으로 만든 새 브랜드 아이덴티티 공개](https://designcompass.org/2026/12/11/aws-rebrand-koto-building-blocks/)

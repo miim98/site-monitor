@@ -28,6 +28,20 @@
     ]
   },
   {
+    "site": "designcompass-아티클",
+    "url": "https://designcompass.org/article/",
+    "items": [
+      {
+        "title": "AI가 내 대신 전화를 걸기 시작했다",
+        "link": "https://designcompass.org/2026/11/17/ai-agents-light-and-shadow/"
+      },
+      {
+        "title": "케이스 스터디",
+        "link": "https://designcompass.org/category/article/case-study/"
+      }
+    ]
+  },
+  {
     "site": "does-web-mobile-platform",
     "url": "https://www.does.kr/projects/web-mobile-platform/",
     "items": [
