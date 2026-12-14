@@ -1,7 +1,9 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-13 10:56 UTC_
+_마지막 실행: 2026-12-14 11:41 UTC_
 
+- `2026-12-14T11:40:31.618165+00:00` · designcompass-매거진 — [에라 랩스, 다섯 손끝이 닿은 자리로 만든 로고](https://designcompass.org/2026/12/14/era-labs-five-dot-logo-cotton-design/)
+- `2026-12-14T11:40:31.618165+00:00` · designcompass-매거진 — [유튜브, 브라운관 TV와 옛 로고를 담은 앱 아이콘 7종](https://designcompass.org/2026/12/14/youtube-premium-custom-app-icons/)
 - `2026-12-11T12:54:34.987572+00:00` · designcompass-매거진 — [메타 뮤즈, 인스타그램에 저장한 장소로 일정을 짜는 AI 에이전트 한국 출시](https://designcompass.org/2026/12/11/meta-muse-korea-launch/)
 - `2026-12-11T12:54:34.987572+00:00` · designcompass-매거진 — [아마존웹서비스, 작은 블록으로 만든 새 브랜드 아이덴티티 공개](https://designcompass.org/2026/12/11/aws-rebrand-koto-building-blocks/)
 - `2026-12-10T12:10:02.811252+00:00` · designcompass-매거진 — [미드저니 V9, 프롬프트를 쓰는 동안 이미지가 바뀝니다](https://designcompass.org/2026/12/10/midjourney-v9-live-image-previews/)
