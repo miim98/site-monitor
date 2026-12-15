@@ -1,7 +1,10 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-14 11:41 UTC_
+_마지막 실행: 2026-12-15 17:45 UTC_
 
+- `2026-12-15T17:43:53.483604+00:00` · designcompass-매거진 — [모두의 AI, 전 국민 무료 서비스로 묶인 세 기업의 로고](https://designcompass.org/2026/12/15/ai-for-all-skt-kt-kakao-service-logos/)
+- `2026-12-15T17:43:53.483604+00:00` · designcompass-매거진 — [제미나이 에이전트, 하나의 대화로 일상 업무를 처리하는 AI](https://designcompass.org/2026/12/15/google-gemini-personal-ai-agent/)
+- `2026-12-15T17:43:53.483604+00:00` · designcompass-매거진 — [로우폴리 헬싱키, 실시간 트램을 따라가는 3D 도시 지도](https://designcompass.org/2026/12/14/low-poly-helsinki-live-transit-map/)
 - `2026-12-14T11:40:31.618165+00:00` · designcompass-매거진 — [에라 랩스, 다섯 손끝이 닿은 자리로 만든 로고](https://designcompass.org/2026/12/14/era-labs-five-dot-logo-cotton-design/)
 - `2026-12-14T11:40:31.618165+00:00` · designcompass-매거진 — [유튜브, 브라운관 TV와 옛 로고를 담은 앱 아이콘 7종](https://designcompass.org/2026/12/14/youtube-premium-custom-app-icons/)
 - `2026-12-11T12:54:34.987572+00:00` · designcompass-매거진 — [메타 뮤즈, 인스타그램에 저장한 장소로 일정을 짜는 AI 에이전트 한국 출시](https://designcompass.org/2026/12/11/meta-muse-korea-launch/)
