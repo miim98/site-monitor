@@ -1,6 +1,6 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-16 10:39 UTC_
+_마지막 실행: 2026-12-17 03:59 UTC_
 
 - `2026-12-16T10:38:33.646978+00:00` · designcompass-매거진 — [이스타항공, 소문자 ‘eastar’ 옆에 하늘색 별을 단 새 로고](https://designcompass.org/2026/12/16/eastarjet-rebrand-blue-star/)
 - `2026-12-16T10:38:33.646978+00:00` · designcompass-매거진 — [유로 지폐, 산에서 바다까지 물길을 따라 새를 그린 디자인 선정](https://designcompass.org/2026/12/16/euro-banknotes-rivers-birds/)
@@ -31,10 +31,3 @@ _마지막 실행: 2026-12-16 10:39 UTC_
 - `2026-12-03T22:56:43.134584+00:00` · designcompass-매거진 — [스포티파이 랩드, 음악에 맞춰 등고선 그래픽이 움직이는 연말 결산 공개](https://designcompass.org/2026/12/03/spotify-wrapped-audio-reactive-design/)
 - `2026-12-03T22:56:43.134584+00:00` · designcompass-매거진 — [챗GPT, 개인 비서 ‘닷’ 플러스로 확대](https://designcompass.org/2026/12/03/chatgpt-dots-plus/)
 - `2026-12-03T22:56:43.134584+00:00` · designcompass-매거진 — [유튜브 리캡, 최대 6년의 시청 기록을 스크랩북으로 정리](https://designcompass.org/2026/12/03/youtube-recap-scrapbook-scratch-cards/)
-- `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [애플 뮤직 리플레이, 연말 영상에 아티스트 이미지를 담고 전체 청취 기록 추가](https://designcompass.org/2026/12/02/apple-music-replay-all-time-highlights/)
-- `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [안드로이드 17, 테마 색조를 슬라이더로 조절](https://designcompass.org/2026/12/02/android-17-theme-color-slider/)
-- `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [비자, 로고의 첫 글자 ‘V’를 독립 심벌로 확장](https://designcompass.org/2026/12/01/visa-brand-identity-refresh-base-design/)
-- `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [유튜브 모바일, 반투명 캡슐 UI 비주얼 업데이트](https://designcompass.org/2026/12/01/youtube-mobile-glass-feed-tabs/)
-- `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [클로드, 대화에서 만든 도구를 맥·윈도우 앱으로 설치하는 기능 베타 공개](https://designcompass.org/2026/12/01/claude-artifacts-mac-windows-apps/)
-- `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [애플 뮤직, 가로 가사 화면으로 번지는 앨범 아트](https://designcompass.org/2026/11/30/apple-music-landscape-lyrics-animated-artwork/)
-- `2026-12-02T19:19:55.992843+00:00` · designcompass-매거진 — [구글 딥마인드, 제미나이 4 네온으로 핀볼이 조명을 켜는 오락실 구현](https://designcompass.org/2026/11/30/gemini-neon-arcade-pinball-simulation/)
