@@ -1,7 +1,8 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-17 03:59 UTC_
+_마지막 실행: 2026-12-18 03:20 UTC_
 
+- `2026-12-18T03:18:34.029016+00:00` · designcompass-매거진 — [클로드, 말로 만드는 스마트폰 홈 화면 위젯](https://designcompass.org/2026/12/18/claude-home-screen-widgets/)
 - `2026-12-16T10:38:33.646978+00:00` · designcompass-매거진 — [이스타항공, 소문자 ‘eastar’ 옆에 하늘색 별을 단 새 로고](https://designcompass.org/2026/12/16/eastarjet-rebrand-blue-star/)
 - `2026-12-16T10:38:33.646978+00:00` · designcompass-매거진 — [유로 지폐, 산에서 바다까지 물길을 따라 새를 그린 디자인 선정](https://designcompass.org/2026/12/16/euro-banknotes-rivers-birds/)
 - `2026-12-16T10:38:33.646978+00:00` · designcompass-매거진 — [오픈AI 스카이다이브, 맥 화면에 클릭할 곳을 표시하는 새 인터페이스](https://designcompass.org/2026/12/16/openai-skydive-mac-interface/)
@@ -27,7 +28,3 @@ _마지막 실행: 2026-12-17 03:59 UTC_
 - `2026-12-04T12:09:18.813976+00:00` · designcompass-매거진 — [구글, AI를 위한 컬러 시스템 디자인](https://designcompass.org/2026/12/04/google-workspace-icon-gradient-design/)
 - `2026-12-04T12:09:18.813976+00:00` · designcompass-매거진 — [애플, 2026 앱스토어 어워드 수상작 발표](https://designcompass.org/2026/12/04/apple-app-store-awards-2026-winners/)
 - `2026-12-04T12:09:18.813976+00:00` · designcompass-매거진 — [스이카, 펭귄 잇는 보라색 토끼 마스코트 공개](https://designcompass.org/2026/11/29/suica-purple-rabbit-mascot/)
-- `2026-12-03T22:56:43.134584+00:00` · designcompass-매거진 — [팬톤, 2027년 올해의 색으로 물빛 청록색 ‘아쿠아 스플래시’ 선정](https://designcompass.org/2026/12/03/pantone-color-of-the-year-aqua-splash/)
-- `2026-12-03T22:56:43.134584+00:00` · designcompass-매거진 — [스포티파이 랩드, 음악에 맞춰 등고선 그래픽이 움직이는 연말 결산 공개](https://designcompass.org/2026/12/03/spotify-wrapped-audio-reactive-design/)
-- `2026-12-03T22:56:43.134584+00:00` · designcompass-매거진 — [챗GPT, 개인 비서 ‘닷’ 플러스로 확대](https://designcompass.org/2026/12/03/chatgpt-dots-plus/)
-- `2026-12-03T22:56:43.134584+00:00` · designcompass-매거진 — [유튜브 리캡, 최대 6년의 시청 기록을 스크랩북으로 정리](https://designcompass.org/2026/12/03/youtube-recap-scrapbook-scratch-cards/)

@@ -1,33 +1,5 @@
 [
   {
-    "timestamp": "2026-12-03T22:56:43.134584+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "팬톤, 2027년 올해의 색으로 물빛 청록색 ‘아쿠아 스플래시’ 선정",
-    "link": "https://designcompass.org/2026/12/03/pantone-color-of-the-year-aqua-splash/"
-  },
-  {
-    "timestamp": "2026-12-03T22:56:43.134584+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "스포티파이 랩드, 음악에 맞춰 등고선 그래픽이 움직이는 연말 결산 공개",
-    "link": "https://designcompass.org/2026/12/03/spotify-wrapped-audio-reactive-design/"
-  },
-  {
-    "timestamp": "2026-12-03T22:56:43.134584+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "챗GPT, 개인 비서 ‘닷’ 플러스로 확대",
-    "link": "https://designcompass.org/2026/12/03/chatgpt-dots-plus/"
-  },
-  {
-    "timestamp": "2026-12-03T22:56:43.134584+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "유튜브 리캡, 최대 6년의 시청 기록을 스크랩북으로 정리",
-    "link": "https://designcompass.org/2026/12/03/youtube-recap-scrapbook-scratch-cards/"
-  },
-  {
     "timestamp": "2026-12-04T12:09:18.813976+00:00",
     "site": "designcompass-매거진",
     "url": "https://designcompass.org/magazine/",
@@ -201,5 +173,12 @@
     "url": "https://designcompass.org/magazine/",
     "title": "오픈AI 스카이다이브, 맥 화면에 클릭할 곳을 표시하는 새 인터페이스",
     "link": "https://designcompass.org/2026/12/16/openai-skydive-mac-interface/"
+  },
+  {
+    "timestamp": "2026-12-18T03:18:34.029016+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "클로드, 말로 만드는 스마트폰 홈 화면 위젯",
+    "link": "https://designcompass.org/2026/12/18/claude-home-screen-widgets/"
   }
 ]
