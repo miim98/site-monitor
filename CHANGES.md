@@ -1,6 +1,6 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-18 03:20 UTC_
+_마지막 실행: 2026-12-19 03:16 UTC_
 
 - `2026-12-18T03:18:34.029016+00:00` · designcompass-매거진 — [클로드, 말로 만드는 스마트폰 홈 화면 위젯](https://designcompass.org/2026/12/18/claude-home-screen-widgets/)
 - `2026-12-16T10:38:33.646978+00:00` · designcompass-매거진 — [이스타항공, 소문자 ‘eastar’ 옆에 하늘색 별을 단 새 로고](https://designcompass.org/2026/12/16/eastarjet-rebrand-blue-star/)
@@ -24,7 +24,3 @@ _마지막 실행: 2026-12-18 03:20 UTC_
 - `2026-12-08T09:06:13.730269+00:00` · designcompass-매거진 — [챗GPT, 대화 옆에서 팀원과 같은 피그마 캔버스 편집](https://designcompass.org/2026/12/08/figma-live-canvas-chatgpt/)
 - `2026-12-08T09:06:13.730269+00:00` · designcompass-매거진 — [엑스, 웹 일부 화면에서 처프 대신 가변 서체 XVF 포착](https://designcompass.org/2026/12/07/x-web-font-chirp-xvf/)
 - `2026-12-08T09:06:13.730269+00:00` · designcompass-매거진 — [스포티파이, 2026 랩드의 추상 도형을 모아 지구본을 만든 과정 공개](https://designcompass.org/2026/12/07/spotify-wrapped-globe-design-process/)
-- `2026-12-04T12:09:18.813976+00:00` · designcompass-매거진 — [GOB, 서체로 설계한 귀마개 브랜딩](https://designcompass.org/2026/12/04/gob-earplugs-brand-identity-packaging/)
-- `2026-12-04T12:09:18.813976+00:00` · designcompass-매거진 — [구글, AI를 위한 컬러 시스템 디자인](https://designcompass.org/2026/12/04/google-workspace-icon-gradient-design/)
-- `2026-12-04T12:09:18.813976+00:00` · designcompass-매거진 — [애플, 2026 앱스토어 어워드 수상작 발표](https://designcompass.org/2026/12/04/apple-app-store-awards-2026-winners/)
-- `2026-12-04T12:09:18.813976+00:00` · designcompass-매거진 — [스이카, 펭귄 잇는 보라색 토끼 마스코트 공개](https://designcompass.org/2026/11/29/suica-purple-rabbit-mascot/)
