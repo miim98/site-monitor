@@ -1,6 +1,6 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-20 02:56 UTC_
+_마지막 실행: 2026-12-21 03:18 UTC_
 
 - `2026-12-18T03:18:34.029016+00:00` · designcompass-매거진 — [클로드, 말로 만드는 스마트폰 홈 화면 위젯](https://designcompass.org/2026/12/18/claude-home-screen-widgets/)
 - `2026-12-16T10:38:33.646978+00:00` · designcompass-매거진 — [이스타항공, 소문자 ‘eastar’ 옆에 하늘색 별을 단 새 로고](https://designcompass.org/2026/12/16/eastarjet-rebrand-blue-star/)
