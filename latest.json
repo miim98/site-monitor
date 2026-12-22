@@ -1,5 +1,33 @@
 [
   {
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "items": [
+      {
+        "title": "아틀리에 스캐폴드, 칸 수에 맞춰 소품까지 재배치하는 3D 선반",
+        "link": "https://designcompass.org/2026/12/22/atelier-scaffold/"
+      },
+      {
+        "title": "오픈소스로 클로드 키운 앤트로픽, 다른 AI 학습법 연구엔 제동",
+        "link": "https://designcompass.org/2026/12/22/anthropic-claude-pretraining-limits/"
+      }
+    ]
+  },
+  {
+    "site": "designcompass-아티클",
+    "url": "https://designcompass.org/article/",
+    "items": [
+      {
+        "title": "AI가 내 대신 전화를 걸기 시작했다",
+        "link": "https://designcompass.org/2026/11/17/ai-agents-light-and-shadow/"
+      },
+      {
+        "title": "케이스 스터디",
+        "link": "https://designcompass.org/category/article/case-study/"
+      }
+    ]
+  },
+  {
     "site": "does-web-mobile-platform",
     "url": "https://www.does.kr/projects/web-mobile-platform/",
     "items": [

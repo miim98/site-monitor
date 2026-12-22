@@ -1,7 +1,12 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-21 03:18 UTC_
+_마지막 실행: 2026-12-22 04:58 UTC_
 
+- `2026-12-22T04:55:35.292421+00:00` · designcompass-매거진 — [아틀리에 스캐폴드, 칸 수에 맞춰 소품까지 재배치하는 3D 선반](https://designcompass.org/2026/12/22/atelier-scaffold/)
+- `2026-12-22T04:55:35.292421+00:00` · designcompass-매거진 — [오픈소스로 클로드 키운 앤트로픽, 다른 AI 학습법 연구엔 제동](https://designcompass.org/2026/12/22/anthropic-claude-pretraining-limits/)
+- `2026-12-22T04:55:35.292421+00:00` · designcompass-매거진 — [카카오톡, 두 손가락으로 불러내는 AI 에이전트 ‘하츠’](https://designcompass.org/2026/12/22/kakaotalk-hearts/)
+- `2026-12-22T04:55:35.292421+00:00` · designcompass-매거진 — [듀오링고, 잠실에 문을 여는 초록색 편의점 ‘듀오마트’](https://designcompass.org/2026/12/21/duolingo-duomart-seoul/)
+- `2026-12-22T04:55:35.292421+00:00` · designcompass-매거진 — [제미나이 헬륨, 말하고 흥얼거리면 바뀌는 3D 디스코](https://designcompass.org/2026/12/21/gemini-helium-3d-disco/)
 - `2026-12-18T03:18:34.029016+00:00` · designcompass-매거진 — [클로드, 말로 만드는 스마트폰 홈 화면 위젯](https://designcompass.org/2026/12/18/claude-home-screen-widgets/)
 - `2026-12-16T10:38:33.646978+00:00` · designcompass-매거진 — [이스타항공, 소문자 ‘eastar’ 옆에 하늘색 별을 단 새 로고](https://designcompass.org/2026/12/16/eastarjet-rebrand-blue-star/)
 - `2026-12-16T10:38:33.646978+00:00` · designcompass-매거진 — [유로 지폐, 산에서 바다까지 물길을 따라 새를 그린 디자인 선정](https://designcompass.org/2026/12/16/euro-banknotes-rivers-birds/)
