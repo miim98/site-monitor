@@ -1,7 +1,9 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-22 04:58 UTC_
+_마지막 실행: 2026-12-23 04:12 UTC_
 
+- `2026-12-23T04:11:25.799799+00:00` · designcompass-매거진 — [메타, 친구의 AI와 일정을 조율하는 뮤즈 네트워크 공개](https://designcompass.org/2026/12/23/meta-muse-network-ai-agents/)
+- `2026-12-23T04:11:25.799799+00:00` · designcompass-매거진 — [엑스, 스크롤하면 홈 버튼으로 줄어드는 리퀴드 글래스 탭 바](https://designcompass.org/2026/12/23/x-ios-liquid-glass-tab-bar/)
 - `2026-12-22T04:55:35.292421+00:00` · designcompass-매거진 — [아틀리에 스캐폴드, 칸 수에 맞춰 소품까지 재배치하는 3D 선반](https://designcompass.org/2026/12/22/atelier-scaffold/)
 - `2026-12-22T04:55:35.292421+00:00` · designcompass-매거진 — [오픈소스로 클로드 키운 앤트로픽, 다른 AI 학습법 연구엔 제동](https://designcompass.org/2026/12/22/anthropic-claude-pretraining-limits/)
 - `2026-12-22T04:55:35.292421+00:00` · designcompass-매거진 — [카카오톡, 두 손가락으로 불러내는 AI 에이전트 ‘하츠’](https://designcompass.org/2026/12/22/kakaotalk-hearts/)
@@ -24,8 +26,3 @@ _마지막 실행: 2026-12-22 04:58 UTC_
 - `2026-12-09T08:41:18.976415+00:00` · designcompass-매거진 — [에어프랑스-KLM, 두 항공사 이름을 뺀 ‘아라벨’에 엇갈린 반응](https://designcompass.org/2026/12/09/air-france-klm-aravel-group-rebrand/)
 - `2026-12-09T08:41:18.976415+00:00` · designcompass-매거진 — [커피빈코리아, 광화문을 로고에 담은 ‘커피서울’로 간판 교체](https://designcompass.org/2026/12/09/coffee-bean-korea-coffee-seoul-rebrand/)
 - `2026-12-09T08:41:18.976415+00:00` · designcompass-매거진 — [구글, 나노 바나나 3에서 이미지 속 사물만 골라 편집](https://designcompass.org/2026/12/09/google-nano-banana-3-object-editing/)
-- `2026-12-08T09:06:13.730269+00:00` · designcompass-매거진 — [카란 싱, 강렬한 밤의 역광으로 그리는 사물의 윤곽](https://designcompass.org/2026/12/08/karan-singh-graphic-design-color-pattern/)
-- `2026-12-08T09:06:13.730269+00:00` · designcompass-매거진 — [애플 건강, 장기 추이와 ‘건강 나이’를 보여주는 화면을 iOS 27.3 출시 후보판에 추가](https://designcompass.org/2026/12/08/apple-health-age-longevity-ios/)
-- `2026-12-08T09:06:13.730269+00:00` · designcompass-매거진 — [챗GPT, 대화 옆에서 팀원과 같은 피그마 캔버스 편집](https://designcompass.org/2026/12/08/figma-live-canvas-chatgpt/)
-- `2026-12-08T09:06:13.730269+00:00` · designcompass-매거진 — [엑스, 웹 일부 화면에서 처프 대신 가변 서체 XVF 포착](https://designcompass.org/2026/12/07/x-web-font-chirp-xvf/)
-- `2026-12-08T09:06:13.730269+00:00` · designcompass-매거진 — [스포티파이, 2026 랩드의 추상 도형을 모아 지구본을 만든 과정 공개](https://designcompass.org/2026/12/07/spotify-wrapped-globe-design-process/)

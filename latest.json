@@ -1,15 +1,29 @@
 [
   {
+    "site": "plusx-experience",
+    "url": "https://www.plus-ex.com/experience",
+    "items": [
+      {
+        "title": "eyes",
+        "link": "https://www.plus-ex.com/experience#eyes"
+      },
+      {
+        "title": "essenherb",
+        "link": "https://www.plus-ex.com/experience#essenherb"
+      }
+    ]
+  },
+  {
     "site": "designcompass-매거진",
     "url": "https://designcompass.org/magazine/",
     "items": [
       {
-        "title": "아틀리에 스캐폴드, 칸 수에 맞춰 소품까지 재배치하는 3D 선반",
-        "link": "https://designcompass.org/2026/12/22/atelier-scaffold/"
+        "title": "메타, 친구의 AI와 일정을 조율하는 뮤즈 네트워크 공개",
+        "link": "https://designcompass.org/2026/12/23/meta-muse-network-ai-agents/"
       },
       {
-        "title": "오픈소스로 클로드 키운 앤트로픽, 다른 AI 학습법 연구엔 제동",
-        "link": "https://designcompass.org/2026/12/22/anthropic-claude-pretraining-limits/"
+        "title": "엑스, 스크롤하면 홈 버튼으로 줄어드는 리퀴드 글래스 탭 바",
+        "link": "https://designcompass.org/2026/12/23/x-ios-liquid-glass-tab-bar/"
       }
     ]
   },

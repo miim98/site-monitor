@@ -1,40 +1,5 @@
 [
   {
-    "timestamp": "2026-12-08T09:06:13.730269+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "카란 싱, 강렬한 밤의 역광으로 그리는 사물의 윤곽",
-    "link": "https://designcompass.org/2026/12/08/karan-singh-graphic-design-color-pattern/"
-  },
-  {
-    "timestamp": "2026-12-08T09:06:13.730269+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "애플 건강, 장기 추이와 ‘건강 나이’를 보여주는 화면을 iOS 27.3 출시 후보판에 추가",
-    "link": "https://designcompass.org/2026/12/08/apple-health-age-longevity-ios/"
-  },
-  {
-    "timestamp": "2026-12-08T09:06:13.730269+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "챗GPT, 대화 옆에서 팀원과 같은 피그마 캔버스 편집",
-    "link": "https://designcompass.org/2026/12/08/figma-live-canvas-chatgpt/"
-  },
-  {
-    "timestamp": "2026-12-08T09:06:13.730269+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "엑스, 웹 일부 화면에서 처프 대신 가변 서체 XVF 포착",
-    "link": "https://designcompass.org/2026/12/07/x-web-font-chirp-xvf/"
-  },
-  {
-    "timestamp": "2026-12-08T09:06:13.730269+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "스포티파이, 2026 랩드의 추상 도형을 모아 지구본을 만든 과정 공개",
-    "link": "https://designcompass.org/2026/12/07/spotify-wrapped-globe-design-process/"
-  },
-  {
     "timestamp": "2026-12-09T08:41:18.976415+00:00",
     "site": "plusx-experience",
     "url": "https://www.plus-ex.com/experience",
@@ -187,5 +152,19 @@
     "url": "https://designcompass.org/magazine/",
     "title": "제미나이 헬륨, 말하고 흥얼거리면 바뀌는 3D 디스코",
     "link": "https://designcompass.org/2026/12/21/gemini-helium-3d-disco/"
+  },
+  {
+    "timestamp": "2026-12-23T04:11:25.799799+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "메타, 친구의 AI와 일정을 조율하는 뮤즈 네트워크 공개",
+    "link": "https://designcompass.org/2026/12/23/meta-muse-network-ai-agents/"
+  },
+  {
+    "timestamp": "2026-12-23T04:11:25.799799+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "엑스, 스크롤하면 홈 버튼으로 줄어드는 리퀴드 글래스 탭 바",
+    "link": "https://designcompass.org/2026/12/23/x-ios-liquid-glass-tab-bar/"
   }
 ]
