@@ -1,33 +1,5 @@
 [
   {
-    "timestamp": "2026-12-09T08:41:18.976415+00:00",
-    "site": "plusx-experience",
-    "url": "https://www.plus-ex.com/experience",
-    "title": "eyes",
-    "link": "https://www.plus-ex.com/experience#eyes"
-  },
-  {
-    "timestamp": "2026-12-09T08:41:18.976415+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "에어프랑스-KLM, 두 항공사 이름을 뺀 ‘아라벨’에 엇갈린 반응",
-    "link": "https://designcompass.org/2026/12/09/air-france-klm-aravel-group-rebrand/"
-  },
-  {
-    "timestamp": "2026-12-09T08:41:18.976415+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "커피빈코리아, 광화문을 로고에 담은 ‘커피서울’로 간판 교체",
-    "link": "https://designcompass.org/2026/12/09/coffee-bean-korea-coffee-seoul-rebrand/"
-  },
-  {
-    "timestamp": "2026-12-09T08:41:18.976415+00:00",
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
-    "title": "구글, 나노 바나나 3에서 이미지 속 사물만 골라 편집",
-    "link": "https://designcompass.org/2026/12/09/google-nano-banana-3-object-editing/"
-  },
-  {
     "timestamp": "2026-12-10T12:10:02.811252+00:00",
     "site": "designcompass-매거진",
     "url": "https://designcompass.org/magazine/",
@@ -166,5 +138,12 @@
     "url": "https://designcompass.org/magazine/",
     "title": "엑스, 스크롤하면 홈 버튼으로 줄어드는 리퀴드 글래스 탭 바",
     "link": "https://designcompass.org/2026/12/23/x-ios-liquid-glass-tab-bar/"
+  },
+  {
+    "timestamp": "2026-12-24T04:13:35.951280+00:00",
+    "site": "designcompass-매거진",
+    "url": "https://designcompass.org/magazine/",
+    "title": "구글 안티그래비티, 모바일에서 AI 에이전트를 관리",
+    "link": "https://designcompass.org/2026/12/24/google-antigravity-mobile/"
   }
 ]

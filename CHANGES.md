@@ -1,7 +1,8 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-23 04:12 UTC_
+_마지막 실행: 2026-12-24 04:15 UTC_
 
+- `2026-12-24T04:13:35.951280+00:00` · designcompass-매거진 — [구글 안티그래비티, 모바일에서 AI 에이전트를 관리](https://designcompass.org/2026/12/24/google-antigravity-mobile/)
 - `2026-12-23T04:11:25.799799+00:00` · designcompass-매거진 — [메타, 친구의 AI와 일정을 조율하는 뮤즈 네트워크 공개](https://designcompass.org/2026/12/23/meta-muse-network-ai-agents/)
 - `2026-12-23T04:11:25.799799+00:00` · designcompass-매거진 — [엑스, 스크롤하면 홈 버튼으로 줄어드는 리퀴드 글래스 탭 바](https://designcompass.org/2026/12/23/x-ios-liquid-glass-tab-bar/)
 - `2026-12-22T04:55:35.292421+00:00` · designcompass-매거진 — [아틀리에 스캐폴드, 칸 수에 맞춰 소품까지 재배치하는 3D 선반](https://designcompass.org/2026/12/22/atelier-scaffold/)
@@ -22,7 +23,3 @@ _마지막 실행: 2026-12-23 04:12 UTC_
 - `2026-12-11T12:54:34.987572+00:00` · designcompass-매거진 — [아마존웹서비스, 작은 블록으로 만든 새 브랜드 아이덴티티 공개](https://designcompass.org/2026/12/11/aws-rebrand-koto-building-blocks/)
 - `2026-12-10T12:10:02.811252+00:00` · designcompass-매거진 — [미드저니 V9, 프롬프트를 쓰는 동안 이미지가 바뀝니다](https://designcompass.org/2026/12/10/midjourney-v9-live-image-previews/)
 - `2026-12-10T12:10:02.811252+00:00` · designcompass-매거진 — [아이즈, 렌즈의 굴절과 초점을 앱에 담은 리브랜딩](https://designcompass.org/2026/12/10/plus-x-eyes-rebrand/)
-- `2026-12-09T08:41:18.976415+00:00` · plusx-experience — [eyes](https://www.plus-ex.com/experience#eyes)
-- `2026-12-09T08:41:18.976415+00:00` · designcompass-매거진 — [에어프랑스-KLM, 두 항공사 이름을 뺀 ‘아라벨’에 엇갈린 반응](https://designcompass.org/2026/12/09/air-france-klm-aravel-group-rebrand/)
-- `2026-12-09T08:41:18.976415+00:00` · designcompass-매거진 — [커피빈코리아, 광화문을 로고에 담은 ‘커피서울’로 간판 교체](https://designcompass.org/2026/12/09/coffee-bean-korea-coffee-seoul-rebrand/)
-- `2026-12-09T08:41:18.976415+00:00` · designcompass-매거진 — [구글, 나노 바나나 3에서 이미지 속 사물만 골라 편집](https://designcompass.org/2026/12/09/google-nano-banana-3-object-editing/)
