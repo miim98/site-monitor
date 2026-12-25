@@ -1,7 +1,8 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-24 04:15 UTC_
+_마지막 실행: 2026-12-25 03:59 UTC_
 
+- `2026-12-25T03:56:17.632492+00:00` · designcompass-매거진 — [펜타그램, 2026년 디자인 프로젝트를 돌아보다](https://designcompass.org/2026/12/24/pentagram-2026-year-in-review/)
 - `2026-12-24T04:13:35.951280+00:00` · designcompass-매거진 — [구글 안티그래비티, 모바일에서 AI 에이전트를 관리](https://designcompass.org/2026/12/24/google-antigravity-mobile/)
 - `2026-12-23T04:11:25.799799+00:00` · designcompass-매거진 — [메타, 친구의 AI와 일정을 조율하는 뮤즈 네트워크 공개](https://designcompass.org/2026/12/23/meta-muse-network-ai-agents/)
 - `2026-12-23T04:11:25.799799+00:00` · designcompass-매거진 — [엑스, 스크롤하면 홈 버튼으로 줄어드는 리퀴드 글래스 탭 바](https://designcompass.org/2026/12/23/x-ios-liquid-glass-tab-bar/)
@@ -21,5 +22,3 @@ _마지막 실행: 2026-12-24 04:15 UTC_
 - `2026-12-14T11:40:31.618165+00:00` · designcompass-매거진 — [유튜브, 브라운관 TV와 옛 로고를 담은 앱 아이콘 7종](https://designcompass.org/2026/12/14/youtube-premium-custom-app-icons/)
 - `2026-12-11T12:54:34.987572+00:00` · designcompass-매거진 — [메타 뮤즈, 인스타그램에 저장한 장소로 일정을 짜는 AI 에이전트 한국 출시](https://designcompass.org/2026/12/11/meta-muse-korea-launch/)
 - `2026-12-11T12:54:34.987572+00:00` · designcompass-매거진 — [아마존웹서비스, 작은 블록으로 만든 새 브랜드 아이덴티티 공개](https://designcompass.org/2026/12/11/aws-rebrand-koto-building-blocks/)
-- `2026-12-10T12:10:02.811252+00:00` · designcompass-매거진 — [미드저니 V9, 프롬프트를 쓰는 동안 이미지가 바뀝니다](https://designcompass.org/2026/12/10/midjourney-v9-live-image-previews/)
-- `2026-12-10T12:10:02.811252+00:00` · designcompass-매거진 — [아이즈, 렌즈의 굴절과 초점을 앱에 담은 리브랜딩](https://designcompass.org/2026/12/10/plus-x-eyes-rebrand/)
