@@ -1,15 +1,15 @@
 [
   {
-    "site": "designcompass-매거진",
-    "url": "https://designcompass.org/magazine/",
+    "site": "plusx-experience",
+    "url": "https://www.plus-ex.com/experience",
     "items": [
       {
-        "title": "펜타그램, 2026년 디자인 프로젝트를 돌아보다",
-        "link": "https://designcompass.org/2026/12/24/pentagram-2026-year-in-review/"
+        "title": "eyes",
+        "link": "https://www.plus-ex.com/experience#eyes"
       },
       {
-        "title": "구글 안티그래비티, 모바일에서 AI 에이전트를 관리",
-        "link": "https://designcompass.org/2026/12/24/google-antigravity-mobile/"
+        "title": "essenherb",
+        "link": "https://www.plus-ex.com/experience#essenherb"
       }
     ]
   },

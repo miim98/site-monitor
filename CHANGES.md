@@ -1,6 +1,6 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-25 03:59 UTC_
+_마지막 실행: 2026-12-26 03:56 UTC_
 
 - `2026-12-25T03:56:17.632492+00:00` · designcompass-매거진 — [펜타그램, 2026년 디자인 프로젝트를 돌아보다](https://designcompass.org/2026/12/24/pentagram-2026-year-in-review/)
 - `2026-12-24T04:13:35.951280+00:00` · designcompass-매거진 — [구글 안티그래비티, 모바일에서 AI 에이전트를 관리](https://designcompass.org/2026/12/24/google-antigravity-mobile/)
@@ -20,5 +20,3 @@ _마지막 실행: 2026-12-25 03:59 UTC_
 - `2026-12-15T17:43:53.483604+00:00` · designcompass-매거진 — [로우폴리 헬싱키, 실시간 트램을 따라가는 3D 도시 지도](https://designcompass.org/2026/12/14/low-poly-helsinki-live-transit-map/)
 - `2026-12-14T11:40:31.618165+00:00` · designcompass-매거진 — [에라 랩스, 다섯 손끝이 닿은 자리로 만든 로고](https://designcompass.org/2026/12/14/era-labs-five-dot-logo-cotton-design/)
 - `2026-12-14T11:40:31.618165+00:00` · designcompass-매거진 — [유튜브, 브라운관 TV와 옛 로고를 담은 앱 아이콘 7종](https://designcompass.org/2026/12/14/youtube-premium-custom-app-icons/)
-- `2026-12-11T12:54:34.987572+00:00` · designcompass-매거진 — [메타 뮤즈, 인스타그램에 저장한 장소로 일정을 짜는 AI 에이전트 한국 출시](https://designcompass.org/2026/12/11/meta-muse-korea-launch/)
-- `2026-12-11T12:54:34.987572+00:00` · designcompass-매거진 — [아마존웹서비스, 작은 블록으로 만든 새 브랜드 아이덴티티 공개](https://designcompass.org/2026/12/11/aws-rebrand-koto-building-blocks/)
