@@ -1,6 +1,6 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-26 03:56 UTC_
+_마지막 실행: 2026-12-27 03:35 UTC_
 
 - `2026-12-25T03:56:17.632492+00:00` · designcompass-매거진 — [펜타그램, 2026년 디자인 프로젝트를 돌아보다](https://designcompass.org/2026/12/24/pentagram-2026-year-in-review/)
 - `2026-12-24T04:13:35.951280+00:00` · designcompass-매거진 — [구글 안티그래비티, 모바일에서 AI 에이전트를 관리](https://designcompass.org/2026/12/24/google-antigravity-mobile/)
