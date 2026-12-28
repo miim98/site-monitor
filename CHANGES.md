@@ -1,7 +1,10 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-27 03:35 UTC_
+_마지막 실행: 2026-12-28 04:01 UTC_
 
+- `2026-12-28T03:58:08.537993+00:00` · designcompass-매거진 — [오모도, 가구를 옮기듯 색면을 재배치하는 그래픽](https://designcompass.org/2026/12/28/omodo-layers-of-living-tiare-payano/)
+- `2026-12-28T03:58:08.537993+00:00` · designcompass-매거진 — [클로드, 사용자를 대신해 로그인하는 AI](https://designcompass.org/2026/12/28/claude-saved-logins/)
+- `2026-12-28T03:58:08.537993+00:00` · designcompass-매거진 — [카카오맵, 서울 시내버스의 움직임을 초 단위로 표시](https://designcompass.org/2026/12/28/kakaomap-seoul-live-bus-tracking/)
 - `2026-12-25T03:56:17.632492+00:00` · designcompass-매거진 — [펜타그램, 2026년 디자인 프로젝트를 돌아보다](https://designcompass.org/2026/12/24/pentagram-2026-year-in-review/)
 - `2026-12-24T04:13:35.951280+00:00` · designcompass-매거진 — [구글 안티그래비티, 모바일에서 AI 에이전트를 관리](https://designcompass.org/2026/12/24/google-antigravity-mobile/)
 - `2026-12-23T04:11:25.799799+00:00` · designcompass-매거진 — [메타, 친구의 AI와 일정을 조율하는 뮤즈 네트워크 공개](https://designcompass.org/2026/12/23/meta-muse-network-ai-agents/)
