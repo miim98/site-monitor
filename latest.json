@@ -1,15 +1,43 @@
 [
   {
+    "site": "plusx-experience",
+    "url": "https://www.plus-ex.com/experience",
+    "items": [
+      {
+        "title": "eyes",
+        "link": "https://www.plus-ex.com/experience#eyes"
+      },
+      {
+        "title": "essenherb",
+        "link": "https://www.plus-ex.com/experience#essenherb"
+      }
+    ]
+  },
+  {
     "site": "designcompass-매거진",
     "url": "https://designcompass.org/magazine/",
     "items": [
       {
-        "title": "오모도, 가구를 옮기듯 색면을 재배치하는 그래픽",
-        "link": "https://designcompass.org/2026/12/28/omodo-layers-of-living-tiare-payano/"
+        "title": "오픈AI, 아이폰에서 직접 만드는 아이폰 앱",
+        "link": "https://designcompass.org/2026/12/29/openai-codex-cloud-iphone-app-preview/"
       },
       {
-        "title": "클로드, 사용자를 대신해 로그인하는 AI",
-        "link": "https://designcompass.org/2026/12/28/claude-saved-logins/"
+        "title": "오모도, 가구를 옮기듯 색면을 재배치하는 그래픽",
+        "link": "https://designcompass.org/2026/12/28/omodo-layers-of-living-tiare-payano/"
+      }
+    ]
+  },
+  {
+    "site": "designcompass-아티클",
+    "url": "https://designcompass.org/article/",
+    "items": [
+      {
+        "title": "AI가 내 대신 전화를 걸기 시작했다",
+        "link": "https://designcompass.org/2026/11/17/ai-agents-light-and-shadow/"
+      },
+      {
+        "title": "케이스 스터디",
+        "link": "https://designcompass.org/category/article/case-study/"
       }
     ]
   },

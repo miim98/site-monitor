@@ -1,7 +1,8 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-28 04:01 UTC_
+_마지막 실행: 2026-12-29 05:22 UTC_
 
+- `2026-12-29T05:20:52.541595+00:00` · designcompass-매거진 — [오픈AI, 아이폰에서 직접 만드는 아이폰 앱](https://designcompass.org/2026/12/29/openai-codex-cloud-iphone-app-preview/)
 - `2026-12-28T03:58:08.537993+00:00` · designcompass-매거진 — [오모도, 가구를 옮기듯 색면을 재배치하는 그래픽](https://designcompass.org/2026/12/28/omodo-layers-of-living-tiare-payano/)
 - `2026-12-28T03:58:08.537993+00:00` · designcompass-매거진 — [클로드, 사용자를 대신해 로그인하는 AI](https://designcompass.org/2026/12/28/claude-saved-logins/)
 - `2026-12-28T03:58:08.537993+00:00` · designcompass-매거진 — [카카오맵, 서울 시내버스의 움직임을 초 단위로 표시](https://designcompass.org/2026/12/28/kakaomap-seoul-live-bus-tracking/)
@@ -21,5 +22,3 @@ _마지막 실행: 2026-12-28 04:01 UTC_
 - `2026-12-15T17:43:53.483604+00:00` · designcompass-매거진 — [모두의 AI, 전 국민 무료 서비스로 묶인 세 기업의 로고](https://designcompass.org/2026/12/15/ai-for-all-skt-kt-kakao-service-logos/)
 - `2026-12-15T17:43:53.483604+00:00` · designcompass-매거진 — [제미나이 에이전트, 하나의 대화로 일상 업무를 처리하는 AI](https://designcompass.org/2026/12/15/google-gemini-personal-ai-agent/)
 - `2026-12-15T17:43:53.483604+00:00` · designcompass-매거진 — [로우폴리 헬싱키, 실시간 트램을 따라가는 3D 도시 지도](https://designcompass.org/2026/12/14/low-poly-helsinki-live-transit-map/)
-- `2026-12-14T11:40:31.618165+00:00` · designcompass-매거진 — [에라 랩스, 다섯 손끝이 닿은 자리로 만든 로고](https://designcompass.org/2026/12/14/era-labs-five-dot-logo-cotton-design/)
-- `2026-12-14T11:40:31.618165+00:00` · designcompass-매거진 — [유튜브, 브라운관 TV와 옛 로고를 담은 앱 아이콘 7종](https://designcompass.org/2026/12/14/youtube-premium-custom-app-icons/)
