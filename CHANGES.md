@@ -1,6 +1,6 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-29 05:22 UTC_
+_마지막 실행: 2026-12-30 04:16 UTC_
 
 - `2026-12-29T05:20:52.541595+00:00` · designcompass-매거진 — [오픈AI, 아이폰에서 직접 만드는 아이폰 앱](https://designcompass.org/2026/12/29/openai-codex-cloud-iphone-app-preview/)
 - `2026-12-28T03:58:08.537993+00:00` · designcompass-매거진 — [오모도, 가구를 옮기듯 색면을 재배치하는 그래픽](https://designcompass.org/2026/12/28/omodo-layers-of-living-tiare-payano/)
@@ -19,6 +19,3 @@ _마지막 실행: 2026-12-29 05:22 UTC_
 - `2026-12-16T10:38:33.646978+00:00` · designcompass-매거진 — [이스타항공, 소문자 ‘eastar’ 옆에 하늘색 별을 단 새 로고](https://designcompass.org/2026/12/16/eastarjet-rebrand-blue-star/)
 - `2026-12-16T10:38:33.646978+00:00` · designcompass-매거진 — [유로 지폐, 산에서 바다까지 물길을 따라 새를 그린 디자인 선정](https://designcompass.org/2026/12/16/euro-banknotes-rivers-birds/)
 - `2026-12-16T10:38:33.646978+00:00` · designcompass-매거진 — [오픈AI 스카이다이브, 맥 화면에 클릭할 곳을 표시하는 새 인터페이스](https://designcompass.org/2026/12/16/openai-skydive-mac-interface/)
-- `2026-12-15T17:43:53.483604+00:00` · designcompass-매거진 — [모두의 AI, 전 국민 무료 서비스로 묶인 세 기업의 로고](https://designcompass.org/2026/12/15/ai-for-all-skt-kt-kakao-service-logos/)
-- `2026-12-15T17:43:53.483604+00:00` · designcompass-매거진 — [제미나이 에이전트, 하나의 대화로 일상 업무를 처리하는 AI](https://designcompass.org/2026/12/15/google-gemini-personal-ai-agent/)
-- `2026-12-15T17:43:53.483604+00:00` · designcompass-매거진 — [로우폴리 헬싱키, 실시간 트램을 따라가는 3D 도시 지도](https://designcompass.org/2026/12/14/low-poly-helsinki-live-transit-map/)
