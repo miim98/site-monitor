@@ -1,6 +1,6 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-30 04:16 UTC_
+_마지막 실행: 2026-12-31 04:29 UTC_
 
 - `2026-12-29T05:20:52.541595+00:00` · designcompass-매거진 — [오픈AI, 아이폰에서 직접 만드는 아이폰 앱](https://designcompass.org/2026/12/29/openai-codex-cloud-iphone-app-preview/)
 - `2026-12-28T03:58:08.537993+00:00` · designcompass-매거진 — [오모도, 가구를 옮기듯 색면을 재배치하는 그래픽](https://designcompass.org/2026/12/28/omodo-layers-of-living-tiare-payano/)
@@ -16,6 +16,3 @@ _마지막 실행: 2026-12-30 04:16 UTC_
 - `2026-12-22T04:55:35.292421+00:00` · designcompass-매거진 — [듀오링고, 잠실에 문을 여는 초록색 편의점 ‘듀오마트’](https://designcompass.org/2026/12/21/duolingo-duomart-seoul/)
 - `2026-12-22T04:55:35.292421+00:00` · designcompass-매거진 — [제미나이 헬륨, 말하고 흥얼거리면 바뀌는 3D 디스코](https://designcompass.org/2026/12/21/gemini-helium-3d-disco/)
 - `2026-12-18T03:18:34.029016+00:00` · designcompass-매거진 — [클로드, 말로 만드는 스마트폰 홈 화면 위젯](https://designcompass.org/2026/12/18/claude-home-screen-widgets/)
-- `2026-12-16T10:38:33.646978+00:00` · designcompass-매거진 — [이스타항공, 소문자 ‘eastar’ 옆에 하늘색 별을 단 새 로고](https://designcompass.org/2026/12/16/eastarjet-rebrand-blue-star/)
-- `2026-12-16T10:38:33.646978+00:00` · designcompass-매거진 — [유로 지폐, 산에서 바다까지 물길을 따라 새를 그린 디자인 선정](https://designcompass.org/2026/12/16/euro-banknotes-rivers-birds/)
-- `2026-12-16T10:38:33.646978+00:00` · designcompass-매거진 — [오픈AI 스카이다이브, 맥 화면에 클릭할 곳을 표시하는 새 인터페이스](https://designcompass.org/2026/12/16/openai-skydive-mac-interface/)

@@ -1,19 +1,5 @@
 [
   {
-    "site": "plusx-experience",
-    "url": "https://www.plus-ex.com/experience",
-    "items": [
-      {
-        "title": "eyes",
-        "link": "https://www.plus-ex.com/experience#eyes"
-      },
-      {
-        "title": "essenherb",
-        "link": "https://www.plus-ex.com/experience#essenherb"
-      }
-    ]
-  },
-  {
     "site": "designcompass-매거진",
     "url": "https://designcompass.org/magazine/",
     "items": [
