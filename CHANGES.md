@@ -1,6 +1,6 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2026-12-31 04:29 UTC_
+_마지막 실행: 2027-01-01 04:47 UTC_
 
 - `2026-12-29T05:20:52.541595+00:00` · designcompass-매거진 — [오픈AI, 아이폰에서 직접 만드는 아이폰 앱](https://designcompass.org/2026/12/29/openai-codex-cloud-iphone-app-preview/)
 - `2026-12-28T03:58:08.537993+00:00` · designcompass-매거진 — [오모도, 가구를 옮기듯 색면을 재배치하는 그래픽](https://designcompass.org/2026/12/28/omodo-layers-of-living-tiare-payano/)
@@ -15,4 +15,3 @@ _마지막 실행: 2026-12-31 04:29 UTC_
 - `2026-12-22T04:55:35.292421+00:00` · designcompass-매거진 — [카카오톡, 두 손가락으로 불러내는 AI 에이전트 ‘하츠’](https://designcompass.org/2026/12/22/kakaotalk-hearts/)
 - `2026-12-22T04:55:35.292421+00:00` · designcompass-매거진 — [듀오링고, 잠실에 문을 여는 초록색 편의점 ‘듀오마트’](https://designcompass.org/2026/12/21/duolingo-duomart-seoul/)
 - `2026-12-22T04:55:35.292421+00:00` · designcompass-매거진 — [제미나이 헬륨, 말하고 흥얼거리면 바뀌는 3D 디스코](https://designcompass.org/2026/12/21/gemini-helium-3d-disco/)
-- `2026-12-18T03:18:34.029016+00:00` · designcompass-매거진 — [클로드, 말로 만드는 스마트폰 홈 화면 위젯](https://designcompass.org/2026/12/18/claude-home-screen-widgets/)
