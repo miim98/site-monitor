@@ -1,6 +1,6 @@
 # 새 글 모니터 (최근 14일)
 
-_마지막 실행: 2027-01-01 04:47 UTC_
+_마지막 실행: 2027-01-02 04:11 UTC_
 
 - `2026-12-29T05:20:52.541595+00:00` · designcompass-매거진 — [오픈AI, 아이폰에서 직접 만드는 아이폰 앱](https://designcompass.org/2026/12/29/openai-codex-cloud-iphone-app-preview/)
 - `2026-12-28T03:58:08.537993+00:00` · designcompass-매거진 — [오모도, 가구를 옮기듯 색면을 재배치하는 그래픽](https://designcompass.org/2026/12/28/omodo-layers-of-living-tiare-payano/)
